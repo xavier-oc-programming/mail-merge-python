@@ -1,3 +1,7 @@
+from pathlib import Path
+
+BASE = Path(__file__).parent
+
 #TODO: Create a letter using starting_letter.txt
 #for each name in invited_names.txt
 #Replace the [name] placeholder with the actual name.
@@ -8,11 +12,11 @@
         #Hint3: THis method will help you: https://www.w3schools.com/python/ref_string_strip.asp
 
 # Read the starting letter template
-with open("Input/Letters/starting_letter.txt", "r") as letter_file:
+with open(BASE / "Input" / "Letters" / "starting_letter.txt", "r") as letter_file:
     letter_contents = letter_file.read()
 
 # Read the list of names
-with open("Input/Names/invited_names.txt", "r") as names_file:
+with open(BASE / "Input" / "Names" / "invited_names.txt", "r") as names_file:
     names = names_file.readlines()
 
 
@@ -22,7 +26,7 @@ for name in names:
     personalized_letter  = letter_contents.replace("[name]", stripped_name)
 
     # Save the personalized letter
-    output_path = f'Output/ReadyToSend/letter_for_{stripped_name}'
+    output_path = BASE / "Output" / "ReadyToSend" / f'letter_for_{stripped_name}'
     with open(output_path, "w") as output_file:
         output_file.write(personalized_letter)
 

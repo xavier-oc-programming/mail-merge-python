@@ -1,0 +1,8 @@
+# No pip install required — standard library only.
+# Python 3.10+ recommended (for tuple[...] and X | Y type hints).
+#
+# Standard library modules used:
+#   os        - console clearing in menu.py
+#   sys       - sys.executable and sys.path.insert
+#   subprocess - launching builds from menu.py
+#   pathlib   - Path-based portable file paths
