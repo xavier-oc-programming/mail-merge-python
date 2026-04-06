@@ -1,0 +1,7 @@
+**/__pycache__/
+.DS_Store
+.idea/
+.vscode/
+*.py[cod]
+original/Output/ReadyToSend/letter_for_*
+advanced/output/letter_for_*
